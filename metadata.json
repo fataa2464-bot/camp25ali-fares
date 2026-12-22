@@ -1,0 +1,6 @@
+{
+  "name": "25 DAY STUDY CAMP | FARIS × ALI",
+  "description": "منصة كامب مذاكرة تنافسي لمدة 25 يومًا بين فارس وعلي مع مزامنة لحظية، نظام فتح أيام مستقل، وتسجيل دخول Google.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
